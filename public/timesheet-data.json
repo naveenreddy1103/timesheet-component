@@ -1,0 +1,109 @@
+{
+  "activityGroups": [
+    {
+      "id": "projects",
+      "name": "Projects",
+      "isCollapsed": false,
+      "subGroups": [
+        {
+          "id": "main-project",
+          "name": "Main Project Development",
+          "isCollapsed": false,
+          "packages": [
+            {
+              "id": "project-package",
+              "name": "project package",
+              "entries": {},
+              "tasks": [
+                {
+                  "id": "task-1",
+                  "name": "task 1",
+                  "entries": {},
+                  "isPinned": true
+                },
+                {
+                  "id": "task-2", 
+                  "name": "task 2",
+                  "entries": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bug-fixes",
+          "name": "Bug Fixes & Maintenance",
+          "isCollapsed": true,
+          "packages": [
+            {
+              "id": "project-package",
+              "name": "project package",
+              "entries": {},
+              "tasks": [
+                {
+                  "id": "task-1",
+                  "name": "task 1",
+                  "entries": {},
+                  "isPinned": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "non-project",
+      "name": "NON-PROJECT ACTIVITIES",
+      "isCollapsed": true,
+      "subGroups": [
+        {
+          "id": "technical-training",
+          "name": "Technical Training",
+          "isCollapsed": true,
+          "packages": [
+            {
+              "id": "teaching-package",
+              "name": "Teaching",
+              "entries": {},
+              "tasks": [
+                {
+                  "id": "task-a",
+                  "name": "task A",
+                  "entries": {},
+                  "isPinned": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skill-development",
+          "name": "Skill Development", 
+          "isCollapsed": true,
+          "packages": [
+            {
+              "id": "teaching-package",
+              "name": "Skills",
+              "entries": {},
+              "tasks": [
+                {
+                  "id": "task-a",
+                  "name": "task A",
+                  "entries": {},
+                  "isPinned": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "name": "Leave",
+      "isCollapsed": false,
+      "isSimple": true
+    }
+  ]
+}
